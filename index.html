@@ -36,9 +36,16 @@ body{margin:0;background:#0d0d0f;color:#f4f4f2;font-family:"Archivo",system-ui,s
 #v-shoe .svc{background:#352920;border:1px solid #4a392c;border-radius:10px;padding:16px}
 #v-shoe .svc b{display:block;font-size:16px;font-weight:600}
 #v-shoe .svc span{font-family:"Archivo",sans-serif;font-size:12.5px;color:#c9b8a2;margin-top:5px;display:block;line-height:1.5}
-#v-shoe .quote{margin:32px 0;font-size:18px;font-style:italic;line-height:1.6;text-align:center;padding:0 20px}
-#v-shoe .quote span{display:block;font-family:"DM Mono",monospace;font-size:10.5px;font-style:normal;
-  text-transform:uppercase;letter-spacing:.08em;color:#a8927a;margin-top:10px}
+#v-shoe .photo{margin:34px 0 8px;border-radius:12px;overflow:hidden;border:1px solid #4a392c;
+  box-shadow:0 14px 34px rgba(0,0,0,.35)}
+#v-shoe .photo img{display:block;width:100%;height:auto;filter:sepia(.12) saturate(1.05)}
+#v-shoe .photo .cap{background:#211812;padding:10px 16px;font-family:"DM Mono",monospace;
+  font-size:11px;letter-spacing:.05em;color:#a8927a}
+#v-shoe .reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:34px 0}
+#v-shoe .rev{background:#352920;border:1px solid #4a392c;border-radius:10px;padding:18px}
+#v-shoe .rev p{margin:0 0 12px;font-size:14.5px;font-style:italic;line-height:1.55}
+#v-shoe .rev span{display:block;font-family:"DM Mono",monospace;font-size:10.5px;font-style:normal;
+  text-transform:uppercase;letter-spacing:.06em;color:#8a7358}
 #v-shoe .band{background:#c99a5b;color:#2b2018;padding:24px;text-align:center;margin-top:8px}
 #v-shoe .band .t{font-family:"Archivo",sans-serif;font-size:19px;font-weight:800}
 #v-shoe .band .s{font-family:"Archivo",sans-serif;font-size:13px;margin-top:6px;opacity:.75}
@@ -71,8 +78,19 @@ body{margin:0;background:#0d0d0f;color:#f4f4f2;font-family:"Archivo",system-ui,s
       <div class="svc"><b>Leather Repair</b><span>Bags, belts, jackets</span></div>
     </div>
 
-    <div class="quote">“Very nice people they fixed my hockey skate and now it's like brand new.”
-      <span>Google review · 4.4★ from 43 reviews</span></div>
+    <div class="photo">
+      <img src="images/mississauga-shoe/storefront.jpg" alt="Judy's Alterations storefront inside Newin Centre Mall">
+      <div class="cap">The actual shop — Unit 23, Newin Centre Mall. Real photo from Judy's own Google listing.</div>
+    </div>
+
+    <div class="reviews">
+      <div class="rev"><p>“Very nice people they fixed my hockey skate and now it's like brand new.”</p>
+        <span>Google review · 4.4★ overall</span></div>
+      <div class="rev"><p>“I took my dress shoes which needed new rubber on the heels. He replaced them and they look seamless. Great work, reasonable cost, and fast.”</p>
+        <span>Mike Kwong · Google review</span></div>
+      <div class="rev"><p>“I took my pull-on boots there to have the loop restitched. The gentleman did a fine job, same day and at a reasonable price.”</p>
+        <span>Andrew Graham · Google review</span></div>
+    </div>
 
     <div class="band">
       <div class="t">Drop off. Get a text. Pick up.</div>
